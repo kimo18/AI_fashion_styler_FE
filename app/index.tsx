@@ -11,7 +11,7 @@ export default function SplashScreen() {
     const loadData = async () => {
       try {
         // Simulate async tasks (authentication, fetch data, etc.)
-        await new Promise((resolve) => setTimeout(resolve, 30000));
+        await new Promise((resolve) => setTimeout(resolve, 3000));
       } catch (e) {
         console.error(e);
       } finally {
